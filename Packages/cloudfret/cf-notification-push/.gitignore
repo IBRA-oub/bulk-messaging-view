@@ -1,0 +1,7 @@
+vendor/
+*.log
+.DS_Store
+.env
+.env.local
+coverage/
+.phpunit.result.cache

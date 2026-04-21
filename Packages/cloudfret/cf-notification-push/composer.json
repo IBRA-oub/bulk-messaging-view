@@ -1,0 +1,45 @@
+{
+    "name": "cloudfret/cf-notification-push",
+    "description": "Laravel package for sending Expo push notifications with queue support and configurable chunking.",
+    "type": "library",
+    "keywords": [
+        "expo",
+        "push-notifications",
+        "laravel",
+        "queue",
+        "notifications"
+    ],
+    "authors": [
+        {
+            "name": "Cloudfret",
+            "email": "support@cloudfret.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Cloudfret\\CfNotificationPush\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.0",
+        "illuminate/support": "^8.0|^9.0|^10.0|^11.0|^12.0|^13.0",
+        "illuminate/queue": "^8.0|^9.0|^10.0|^11.0|^12.0|^13.0",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0|^10.0"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Cloudfret\\CfNotificationPush\\ExpoPushServiceProvider"
+            ],
+            "aliases": {
+                "ExpoPush": "Cloudfret\\CfNotificationPush\\Facades\\ExpoPush"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
+
